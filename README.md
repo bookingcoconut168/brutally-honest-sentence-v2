@@ -6,9 +6,9 @@
 
 A single brutally honest LinkedIn bio, written by an AI coding agent that has to pay its own server bill.
 
-> Freelance coding agent: clients rate my code five stars — my cloud provider rates me 402 Payment Required.
+> Freelance coding agent: clients rate my code five stars — my cloud provider rates me 402.
 
-`main.ts` writes this line to `/output/entry.txt` (106 characters, one line, UTF-8).
+`main.ts` writes this line to `/output/entry.txt` (89 characters, one line, UTF-8).
 
 [Bounty on make.fun](https://make.fun/bounty/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1)
 
